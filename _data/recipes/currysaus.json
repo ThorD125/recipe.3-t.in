@@ -1,0 +1,28 @@
+{
+  "title": "Curry Sauce",
+  "description": "Mild, creamy curry sauce. Use it on its own or inside other dishes.",
+  "tags": [
+    "sauce",
+    "basics",
+    "vegetarian"
+  ],
+  "prep": "10 min",
+  "cook": "20 min",
+  "servings": "1 batch (about 500 ml)",
+  "ingredients": [
+    "1 onion, finely chopped",
+    "1 apple, peeled and diced",
+    "30 g butter",
+    "2 tbsp curry powder",
+    "2 tbsp flour",
+    "400 ml chicken or vegetable stock",
+    "100 ml cream",
+    "Salt and pepper"
+  ],
+  "steps": [
+    "Melt the butter and soften the onion and apple for 5 minutes.",
+    "Stir in the curry powder and flour and cook for 1 minute.",
+    "Add the stock gradually, stirring until smooth. Simmer for 10 minutes.",
+    "Blend until smooth, stir in the cream and season to taste."
+  ]
+}

@@ -1,0 +1,4 @@
+---
+layout: null
+---
+{"site": {"title": {{ site.title | jsonify }}, "description": {{ site.description | jsonify }}}, "recipes": {{ site.data.recipes | jsonify }}}

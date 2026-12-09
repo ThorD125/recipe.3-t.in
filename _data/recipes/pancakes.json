@@ -1,0 +1,25 @@
+{
+  "title": "Thin Pancakes",
+  "description": "Simple crêpe-style pancakes for sugar or syrup.",
+  "tags": [
+    "sweet",
+    "quick",
+    "vegetarian"
+  ],
+  "prep": "10 min",
+  "cook": "20 min",
+  "servings": "10 pancakes",
+  "ingredients": [
+    "250 g flour",
+    "3 eggs",
+    "500 ml milk",
+    "Pinch of salt",
+    "Butter for the pan"
+  ],
+  "steps": [
+    "Whisk the flour, eggs and salt with half the milk until smooth, then whisk in the rest.",
+    "Let the batter rest for 15 minutes if you have the time.",
+    "Melt a little butter in a hot pan, pour in a thin layer of batter and tilt to spread.",
+    "Flip when the edges turn golden. Serve with brown sugar or syrup."
+  ]
+}

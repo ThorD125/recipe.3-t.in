@@ -1,0 +1,31 @@
+{
+  "title": "Chicken Curry with Rice",
+  "description": "Weeknight chicken in curry sauce with pineapple.",
+  "tags": [
+    "chicken",
+    "quick"
+  ],
+  "prep": "15 min",
+  "cook": "25 min",
+  "servings": "4",
+  "ingredients": [
+    "600 g chicken breast, in cubes",
+    "1 red bell pepper, in strips",
+    "1 small tin of pineapple chunks",
+    "300 g rice",
+    "Oil, salt and pepper",
+    {
+      "recipe": "currysaus",
+      "amount": "1 batch"
+    }
+  ],
+  "steps": [
+    "Cook the rice according to the package.",
+    {
+      "text": "Make the curry sauce.",
+      "recipe": "currysaus"
+    },
+    "Brown the chicken in oil, add the bell pepper and cook for 5 minutes.",
+    "Pour in the sauce and the drained pineapple and simmer for 5 minutes. Serve with the rice."
+  ]
+}

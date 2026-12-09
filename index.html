@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recipes</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="./">Recipes</a></header>
+  <main>
+    <section class="intro">
+      <h1 class="site-title">Recipes</h1>
+      <input id="search" type="search" placeholder="Search recipes or ingredients…" autocomplete="off">
+      <div id="tags" class="tags"></div>
+    </section>
+    <ul id="list" class="cards"></ul>
+    <p id="empty" hidden>No recipes match.</p>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="assets/app.js"></script>
+  <script>App.home();</script>
+</body>
+</html>
