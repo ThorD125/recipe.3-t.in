@@ -1,6 +1,14 @@
 /* Recipe site. Recipes live as JSON files in _data/recipes/<id>.json;
    Jekyll bundles them into recipes.json, which this script reads. */
 const App = (() => {
+   // Type anywhere on the page to start searching
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;        // keep shortcuts working
+  if (e.key.length !== 1) return;                         // only printable characters
+  if (e.target.closest('input, textarea, select, [contenteditable]')) return; // already typing
+  search.focus();                                         // the keystroke lands in the input
+});
+   
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   // Escaped text with **bold** and *italic*
