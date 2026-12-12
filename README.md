@@ -41,6 +41,22 @@ Text can use `**bold**` and `*italic*`.
 Watch the JSON commas: every item in a list except the last needs one. If a recipe breaks the site,
 paste it into https://jsonlint.com to find the mistake.
 
+## empty example
+
+
+```json
+{
+  "title": "Kip, rijst, Curry",
+  "description": "",
+  "tags": "",
+  "prep": "",
+  "servings": "",
+  "image": "",
+  "ingredients": "",
+  "notes": ""
+}
+```
+
 ## Use another recipe inside a recipe
 
 Put it in the ingredient list as an object with `recipe` (the id) and an optional `amount`:
