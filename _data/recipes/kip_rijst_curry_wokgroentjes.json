@@ -1,0 +1,26 @@
+{
+  "title": "Kip, rijst, Curry en Wokgroentjes",
+  "description": "Rijst met een mix van kip, currysaus en wokgroentjes.",
+  "tags": [
+    "kip",
+    "rijst",
+    "curry",
+    "wokgroentjes",
+    "gerecht"
+  ],
+  "ingredients": [
+    { "recipe": "rijst" },
+    { "recipe": "kip" },
+    { "recipe": "currysaus" },
+    "Kippenbouilon"
+  ],
+  "steps": [
+    { "text": "Maak rijst", "recipe": "rijst" },
+    { "text": "Maak kip", "recipe": "kip" },
+    "Voeg de wokgroentjes toe aan de pan en meng"
+    { "text": "Maak currysaus", "recipe": "currysaus" },
+    "Meng de groentjes tot de currysaus klaar is.",
+    "Wanneer klaar meng de currysaus nu ook in de pan.",
+    "Serveer de rijst en pot met de saus en geniet."
+  ]
+}
