@@ -46,7 +46,7 @@ paste it into https://jsonlint.com to find the mistake.
 
 ```json
 {
-  "title": "Kip, rijst, Curry",
+  "title": "",
   "description": "",
   "tags": "",
   "prep": "",
