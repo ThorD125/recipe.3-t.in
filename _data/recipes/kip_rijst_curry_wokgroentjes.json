@@ -11,14 +11,14 @@
   "ingredients": [
     { "recipe": "rijst" },
     { "recipe": "kip" },
-    { "recipe": "currysaus" },
+    { "recipe": "curry_saus" },
     "Kippenbouilon"
   ],
   "steps": [
     { "text": "Maak rijst", "recipe": "rijst" },
     { "text": "Maak kip", "recipe": "kip" },
     "Voeg de wokgroentjes toe aan de pan en meng"
-    { "text": "Maak currysaus", "recipe": "currysaus" },
+    { "text": "Maak currysaus", "recipe": "curry_saus" },
     "Meng de groentjes tot de currysaus klaar is.",
     "Wanneer klaar meng de currysaus nu ook in de pan.",
     "Serveer de rijst en pot met de saus en geniet."
