@@ -48,10 +48,15 @@ paste it into https://jsonlint.com to find the mistake.
 {
   "title": "",
   "description": "",
-  "tags": [""],
-  "ingredients": [""],
-  "steps": [""],
-  "notes": ""
+  "tags": [
+    ""
+  ],
+  "ingredients": [
+    ""
+  ],
+  "steps": [
+    ""
+  ]
 }
 ```
 
