@@ -48,11 +48,9 @@ paste it into https://jsonlint.com to find the mistake.
 {
   "title": "",
   "description": "",
-  "tags": "",
-  "prep": "",
-  "servings": "",
-  "image": "",
-  "ingredients": "",
+  "tags": [""],
+  "ingredients": [""],
+  "steps": [""],
   "notes": ""
 }
 ```
