@@ -1,0 +1,21 @@
+{
+  "title": "Pasta",
+  "description": "Basis: pasta koken.",
+  "tags": [
+    "pasta",
+    "basis"
+  ],
+  "ingredients": [
+    "Pasta",
+    "Kraanwater"
+  ],
+  "steps": [
+    "Pot vullen met kraanwater.",
+    "Op het vuur zetten met deksel.",
+    "Op de hoogste stand wachten tot het water bubbelt.",
+    "Pasta toevoegen en eens roeren.",
+    "Deksel half op de pot en af en toe roeren.",
+    "Na de kooktijd het water afgieten."
+  ],
+  "notes": "Smakelijk!"
+}

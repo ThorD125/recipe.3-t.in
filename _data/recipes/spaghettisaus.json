@@ -1,0 +1,31 @@
+{
+  "title": "Spaghettisaus",
+  "description": "Bolognesesaus met veel groentjes en gehakt.",
+  "tags": [
+    "saus",
+    "gehakt",
+    "pasta"
+  ],
+  "ingredients": [
+    "3 wortels",
+    "1 courgette",
+    "1 ajuin",
+    "1 paprika",
+    "250 g champignons",
+    "300 g gehakt",
+    "1 bokaal pastasaus",
+    "1 blokje groentenbouillon",
+    "Beetje olijfolie",
+    "Kruiden: peper, lookpoeder, paprika, oregano"
+  ],
+  "steps": [
+    "Alle groentjes kuisen, schillen en snijden.",
+    "Ajuin stoven in olijfolie.",
+    "Wortel, courgette, paprika en champignons toevoegen en goed roeren.",
+    "Gehakt en bouillonblokje toevoegen.",
+    "10 minuutjes sudderen.",
+    "Pastasaus en kruiden toevoegen en goed roeren.",
+    "15 minuutjes sudderen."
+  ],
+  "notes": "Smakelijk!"
+}
