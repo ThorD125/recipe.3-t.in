@@ -1,0 +1,19 @@
+{
+  "title": "Kippensaus",
+  "description": "Saus van kip",
+  "tags": [
+    "kip",
+    "saus"
+  ],
+  "ingredients": [
+    { "recipe": "kip" },
+    "Kippenbouilon",
+    "Water"
+  ],
+  "steps": [
+    { "text": "Maak kip", "recipe": "kip" },
+    "Voeg de kippenbouillon toe aan de pan.",
+    "Crush de kippenbouillon in kleinere delen, zodat dit snel geabsorbeerd kan worden door de boter.",
+    "Voeg water toe en roer"
+  ]
+}
